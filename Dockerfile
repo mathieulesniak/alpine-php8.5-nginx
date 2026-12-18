@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 LABEL Maintainer="Mathieu LESNIAK <mathieu@lesniak.fr>"\
     Description="Lightweight container with Nginx 1.30 & PHP-FPM 8.5 based on Alpine Linux. Full locales enabled"
 
